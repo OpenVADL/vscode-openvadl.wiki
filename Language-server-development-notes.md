@@ -1,4 +1,4 @@
-The integration with our language server is developed on the `wip/lsp` branch.
+The integration with our language server is developed on the `wip/lsp` branch (you may also be interested in the `wip/lsp-server-highlighting` branch).
 
 To run the extension, use a `launch.json` like this:
 ```
