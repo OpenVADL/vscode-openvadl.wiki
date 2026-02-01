@@ -21,6 +21,6 @@ To run the extension, use a `launch.json` like this:
 ```
 This will launch a new VSCode window which will automatically connect to the language server when a `.vadl` file is opened. Currently the communication between client and server is done via local port 10999.
 
-The server can be found in our main openvadl repo, in the [wip/vadl-lsp](https://github.com/OpenVADL/openvadl/tree/wip/vadl-lsp) branch.
+The server can be found in our main [openvadl](https://github.com/OpenVADL/openvadl) repo.
 
-**The server must be started manually (e.g. via `./gradlew :vadl-lsp:run`).**
+**The server must be started manually (e.g. via `./gradlew run --args="lsp"`).**
