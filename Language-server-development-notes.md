@@ -1,26 +1,7 @@
-The integration with our language server is developed on the `wip/lsp` branch (you may also be interested in the `wip/lsp-server-highlighting` branch).
+- Open this repo in VSCode.
+- A `launch.json` is provided, which you can use to launch a new VSCode window which will automatically connect to the language server when a `.vadl` file is opened.
+- In this window you can access the Extension settings (Settings > Extensions > OpenVADL), set it so that the extension connects to the server via TCP port and does not start the server automatically.
+- The server can be found in our main [openvadl](https://github.com/OpenVADL/openvadl) repo.
+- In that repo, start the server via Gradle (e.g. `./gradlew run --args="lsp --port 10999 --no-syntax-highlighting"`).
 
-To run the extension, use a `launch.json` like this:
-```
-{
-	"version": "0.2.0",
-	"configurations": [
-		{
-			"type": "extensionHost",
-			"request": "launch",
-			"name": "Launch Client",
-			"runtimeExecutable": "${execPath}",
-			"args": ["--extensionDevelopmentPath=${workspaceRoot}"],
-			"outFiles": [
-				"${workspaceRoot}/out/**/*.js"
-			],
-			"autoAttachChildProcesses": true
-		}
-	]
-}
-```
-This will launch a new VSCode window which will automatically connect to the language server when a `.vadl` file is opened. Currently the communication between client and server is done via local port 10999.
-
-The server can be found in our main [openvadl](https://github.com/OpenVADL/openvadl) repo.
-
-**The server must be started manually (e.g. via `./gradlew run --args="lsp"`).**
+This way you can control exactly which version of the server you want to use.
