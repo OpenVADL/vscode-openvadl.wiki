@@ -11,7 +11,9 @@ For both, see the official docs: https://code.visualstudio.com/api/working-with-
 - Update `changelog.md`
 - Commit as "Release x.y.z"
 - Create & push new git tag "x.y.z"
+- Run `npm install`
 - Run `vsce package` (this creates the `.vsix` file)
+- Double-check that no undesired files are included in the package
 - Github: Create a Release from the tag:
   - Include the `.vsix` file
   - Put as title: "x.y.z"
