@@ -22,5 +22,7 @@ For both, see the official docs: https://code.visualstudio.com/api/working-with-
 The latest version of this extension can be installed via the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=OpenVADL.vscode-openvadl).
 
 Alternatively, use the `.vsix` extension package for a manual install.
+
+See the [Changelog](CHANGELOG.md).
 ```
 - Run `vsce publish`
